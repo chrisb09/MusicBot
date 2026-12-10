@@ -8,6 +8,8 @@ Published image:
 
 - [docker.io/chrisb09/jmusicbot](https://hub.docker.com/r/chrisb09/jmusicbot)
 
+Linux ARM64 support in the shaded JAR does not imply that every Docker tag supports ARM64. Check the published tag's platform list for `linux/arm64` before pulling it on an ARM64 host.
+
 Container build sources:
 
 - [github.com/chrisb09/jmb-container](https://github.com/chrisb09/jmb-container)

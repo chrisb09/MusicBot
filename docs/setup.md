@@ -106,21 +106,19 @@ You can generate these values with:
 
 This is useful when normal YouTube playback is not enough and you need a more explicit trusted-session style setup.
 
+On Linux ARM64, if automatic ChromeDriver setup fails, install matching Chromium and ChromeDriver packages from your distribution and set `chromepath` and `chromedriverpath` to the installed executable paths.
+
 ## DAVE / Voice Support
 
-This fork includes DAVE support for current Discord voice requirements. In normal supported environments, nothing extra is required beyond using the provided shaded jar.
+The shaded JAR (`JMusicBot-*-All.jar`) bundles the native libraries for Discord voice encryption (DAVE) and Lavaplayer playback on these platforms:
 
-If you run on an unsupported architecture, add the correct native `libdave-jvm` dependency in [pom.xml](/git/MusicBot/pom.xml).
-
-Bundled native targets include:
-
-- Linux glibc x86_64
-- Linux glibc aarch64
-- Linux musl x86_64
-- Linux musl aarch64
-- Windows x86_64
-- Windows aarch64
+- Linux x86_64 and ARM64 (`aarch64`), both glibc and musl
+- Windows x64 (`x86_64`)
 - macOS
+
+Use a 64-bit ARM Java runtime on Linux ARM64. For published container images, see the [Docker guide](docker.md#image).
+
+A native ARM64 JVM on Windows is not supported. libdave has a Windows ARM64 build, but Lavaplayer does not ship Windows ARM64 versions of `connector.dll` and `libmpg123-0.dll`. Adding the DAVE DLL alone would not enable playback.
 
 ## Status Messages
 
