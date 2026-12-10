@@ -163,17 +163,23 @@
         <dependency>
             <groupId>dev.arbjerg</groupId>
             <artifactId>lavaplayer</artifactId>
-            <version>2.2.7</version>
+            <version>${lavaplayer.version}</version>
+        </dependency>
+        <!-- Prefer Lavaplayer's matching common library over the older one pulled in by libdave. -->
+        <dependency>
+            <groupId>dev.arbjerg</groupId>
+            <artifactId>lava-common</artifactId>
+            <version>${lavaplayer.version}</version>
         </dependency>
         <dependency>
             <groupId>dev.arbjerg</groupId>
             <artifactId>lavaplayer-ext-youtube-rotator</artifactId>
-            <version>2.2.4</version>
+            <version>${lavaplayer.version}</version>
         </dependency>
         <dependency>
             <groupId>dev.lavalink.youtube</groupId>
             <artifactId>common</artifactId>
-            <version>f45bbb7aebfcbc1c553769e04af6cd43afa8b7c3-SNAPSHOT</version>
+            <version>7e11ffa8e378047f92cf6f61306be769d3bddb80-SNAPSHOT</version>
         </dependency>
         <dependency>
             <groupId>com.github.jagrosh</groupId>
@@ -311,6 +317,7 @@
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <jda.chewtils.version>2.2.1</jda.chewtils.version>
+        <lavaplayer.version>2.2.7</lavaplayer.version>
         <libdave.version>0.2.0</libdave.version>
         <maven.compiler.source>11</maven.compiler.source>
         <maven.compiler.target>11</maven.compiler.target>
