@@ -60,53 +60,47 @@
         <dependency>
             <groupId>moe.kyokobot.libdave</groupId>
             <artifactId>adapter-jda</artifactId>
-            <version>0.1.2</version>
+            <version>${libdave.version}</version>
         </dependency>
         <dependency>
             <groupId>moe.kyokobot.libdave</groupId>
             <artifactId>impl-jni</artifactId>
-            <version>0.1.2</version>
+            <version>${libdave.version}</version>
         </dependency>
         <dependency>
             <groupId>moe.kyokobot.libdave</groupId>
             <artifactId>natives-linux-x86-64</artifactId>
-            <version>0.1.3</version>
+            <version>${libdave.version}</version>
             <scope>runtime</scope>
         </dependency>
         <dependency>
             <groupId>moe.kyokobot.libdave</groupId>
             <artifactId>natives-linux-aarch64</artifactId>
-            <version>0.1.3</version>
+            <version>${libdave.version}</version>
             <scope>runtime</scope>
         </dependency>
         <dependency>
             <groupId>moe.kyokobot.libdave</groupId>
             <artifactId>natives-linux-musl-x86-64</artifactId>
-            <version>0.1.3</version>
+            <version>${libdave.version}</version>
             <scope>runtime</scope>
         </dependency>
         <dependency>
             <groupId>moe.kyokobot.libdave</groupId>
             <artifactId>natives-linux-musl-aarch64</artifactId>
-            <version>0.1.3</version>
+            <version>${libdave.version}</version>
             <scope>runtime</scope>
         </dependency>
         <dependency>
             <groupId>moe.kyokobot.libdave</groupId>
             <artifactId>natives-win-x86-64</artifactId>
-            <version>0.1.3</version>
-            <scope>runtime</scope>
-        </dependency>
-        <dependency>
-            <groupId>moe.kyokobot.libdave</groupId>
-            <artifactId>natives-win-aarch64</artifactId>
-            <version>0.1.3</version>
+            <version>${libdave.version}</version>
             <scope>runtime</scope>
         </dependency>
         <dependency>
             <groupId>moe.kyokobot.libdave</groupId>
             <artifactId>natives-darwin</artifactId>
-            <version>0.1.3</version>
+            <version>${libdave.version}</version>
             <scope>runtime</scope>
         </dependency>
         <dependency>
@@ -317,6 +311,7 @@
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <jda.chewtils.version>2.2.1</jda.chewtils.version>
+        <libdave.version>0.2.0</libdave.version>
         <maven.compiler.source>11</maven.compiler.source>
         <maven.compiler.target>11</maven.compiler.target>
     </properties>

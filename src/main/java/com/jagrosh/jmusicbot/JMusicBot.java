@@ -188,7 +188,7 @@ public class JMusicBot
         catch(Throwable ex)
         {
             throw new IllegalStateException("Unable to initialize DAVE protocol support via libdave-jvm. "
-                    + "Verify native dependencies are present for this platform (Linux glibc/musl, Windows, or macOS).", ex);
+                    + "The shaded JAR bundles natives for Linux x86_64 and ARM64 (glibc/musl), Windows x64, and macOS.", ex);
         }
     }
     
