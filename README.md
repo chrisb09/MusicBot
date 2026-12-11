@@ -24,6 +24,7 @@ Permanent invite: [discord.gg/hK95396uB3](https://discord.gg/hK95396uB3)
     - Optional JDBC/SQLite playback analytics logging
 - Basic QoL improvements, such as:
     - Docker image and container-friendly deployment path
+    - Linux ARM64 (`aarch64`) support in the shaded JAR for glibc and musl systems
 
 ## Quick Links
 
@@ -98,9 +99,9 @@ If you use PO tokens or visitor data for YouTube, those details are also covered
 
 ## DAVE / Voice Encryption
 
-Discord currently requires DAVE for voice on modern API versions. This fork configures `libdave-jvm` during startup and bundles native binaries for common Linux, Windows, and macOS targets.
+Discord currently requires DAVE for voice on modern API versions. This fork configures `libdave-jvm` during startup and bundles native binaries for Linux x86_64 and ARM64, Windows x64, and macOS.
 
-If you deploy on an unsupported architecture, add the matching native dependency in [pom.xml](/pom.xml). You probably need to build the library from source for your architecture, so have fun with that.
+Native Windows ARM64 playback is not supported: Lavaplayer does not ship its playback DLLs for that platform. See the [setup guide](/docs/setup.md#dave--voice-support) for details.
 
 ## Upstream And Related Work
 
