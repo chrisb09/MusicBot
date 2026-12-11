@@ -2,6 +2,13 @@
 
 This file tracks fork-specific changes that are useful to operators and contributors. It is not meant to replace commit history, but to summarize what changed at a higher level.
 
+## 0.6.8
+
+- Added Linux ARM64 (`aarch64`) support to the shaded JAR for glibc and musl systems.
+- Updated libdave-jvm to `0.2.0` and kept the Java 11-compatible JNI backend.
+- Updated WebDriverManager and the Lavalink YouTube source, and aligned the Lavaplayer modules at `2.2.7`.
+- Clarified that native Windows ARM64 playback is not supported because Lavaplayer does not ship the required playback DLLs.
+
 ## 0.6.3
 
 - Added JDBC-backed playback analytics logging.
